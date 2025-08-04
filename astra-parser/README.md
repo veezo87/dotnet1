@@ -1,6 +1,6 @@
 # Astra Parser
 
-A .NET 8 ASP.NET Core application with Azure Queue message processing for C#.
+A .NET 8 ASP.NET Core application with Azure Queue message processing.
 
 ## Features
 
